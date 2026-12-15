@@ -1,0 +1,4 @@
+<Solution>
+  <Project Path="EnterpriseWorkflowPlatform.Tests/EnterpriseWorkflowPlatform.Tests.csproj" Id="fef3ffb8-a98d-4605-86e4-44a102ec5dfe" />
+  <Project Path="EnterpriseWorkflowPlatform/EnterpriseWorkflowPlatform.csproj" />
+</Solution>
